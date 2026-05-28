@@ -1,1 +1,1 @@
-# SmartFridge2.0
+# SmartFridge_RIS-25-3B
